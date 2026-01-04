@@ -1,0 +1,8 @@
+{
+  "name": "Makala Market",
+  "description": "Une solution simple et accessible qui permet à tout vendeur local — commerçant, étudiant, entrepreneur — de créer sa boutique en ligne depuis son téléphone et de vendre ses produits facilement, sans aucune connaissance technique.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "prompt": ""
+}
